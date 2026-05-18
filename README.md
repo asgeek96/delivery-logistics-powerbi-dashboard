@@ -1,7 +1,15 @@
-# Delivery Logistics Dashboard
-**Tool:** Power BI | **Dataset:** Delivery Logistics (25,000 deliveries, 15 features)
+### 🚚 Delivery Logistics Performance Dashboard
+<p align="center">
+  <a href="https://github.com/asgeek96/delivery-logistics-powerbi-dashboard">
+    <img width="900" alt="Delivery Logistics Performance Dashboard" src="https://github.com/asgeek96/delivery-logistics-powerbi-dashboard/blob/main/Logistics%20%26%20Delivery%20Performance%20Tracker/Screenshot/Operations%20Overview.png" width="900">
+  </a>
+</p>
+3-page Power BI dashboard analysing 25,000 deliveries across 9 partners, 5 regions, 6 weather conditions & 4 delivery modes  
+**DAX:** Delay Rate, Avg Delivery Cost, Avg Rating, Failed Deliveries, On Time Deliveries  
+**Key Finding:** Stormy conditions drive 41.45% delay rate — 2.5× clear weather; Same Day costs 13% more with no reliability advantage  
+Conditional formatting, custom tooltip page, rule-based colour coding, interactive region & weather slicers
 
-A three-page interactive Power BI dashboard analysing delivery performance across 9 partners, 5 regions, 6 weather conditions, and 4 delivery modes — built to surface operational inefficiencies and support logistics decision-making.
+🔗 [View Project](https://github.com/asgeek96/delivery-logistics-powerbi-dashboard) · 📖 [Read Case Study](https://github.com/asgeek96/delivery-logistics-powerbi-dashboard/blob/e7ba4069e6206fd98eefd166044b72b668ba1f95/Logistics%20%26%20Delivery%20Performance%20Tracker/docs/case-study.md)
 
 ---
 
